@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+
+# Data outputs
+wallet_trades.csv
+wallet_trades_clean.csv
+pnl_report.csv
+
+# Misc
+*.log
+
